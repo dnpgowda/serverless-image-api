@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+ 
+# Build / packaged files
+*.zip
+ 
+# Env / secrets
+.env
+ 
+# Python (if used)
+__pycache__/
+*.pyc
+ 
+# Node (if used)
+node_modules/
+ 
+# OS / editor
+.vscode/
+.DS_Store
